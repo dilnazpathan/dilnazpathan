@@ -107,12 +107,20 @@ An interactive dashboard exploring book ratings, authors, and reading trends.
 ---
 
 ---
+<div align="center">
 
-### ✨ A Thought That Drives Me
+<br>
 
-💡 *"Great things are built one line of code, one idea, and one step at a time."*
+<i>"Great ideas begin with curiosity, grow with data, and become reality through AI."</i>
 
-🚀 **Stay Curious | Keep Learning | Build Something Amazing**
+
+<br>
+
+</div>
+
+---
+
+
 
 ---
 
