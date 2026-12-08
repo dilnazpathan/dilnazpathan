@@ -89,11 +89,15 @@
 
 ---
 
-### ✨ My Thought
+---
 
-> "Turning curiosity into code, data into insights, and ideas into innovation."
+### ✨ A Thought That Drives Me
 
-💡 Dream. Learn. Build. Repeat.
+💡 *"Great things are built one line of code, one idea, and one step at a time."*
+
+🚀 **Stay Curious | Keep Learning | Build Something Amazing**
+
+---
 
 
 ## 🤝 Connect With Me
