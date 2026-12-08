@@ -71,12 +71,29 @@
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| WasteWise-AI | AI-powered waste management project |
-| Smart Agriculture MLOps | Machine Learning project for agricultural price prediction |
-| Jungle Safari | Web application developed using PHP, HTML, CSS and MySQL |
+Here are some projects where I apply my skills in Data Science, AI, Machine Learning, and Data Analytics.
 
+### ♻️ [WasteWise-AI](https://github.com/dilnazpathan/WasteWise-AI)
+AI-powered waste management project focused on intelligent waste solutions.
+
+**Technologies:** Python, Machine Learning, React
+
+### 🌱 [Smart Agriculture MLOps](https://github.com/dilnazpathan/Smart-Agriculture-MLOps)
+An end-to-end Machine Learning project for agricultural price prediction and model deployment.
+
+**Technologies:** Python, Machine Learning, FastAPI, MLOps
+
+### 📊 [Superstore Sales Analysis](https://github.com/dilnazpathan/Superstore-Sales-Analysis)
+Sales data analysis using SQL and Power BI to explore business performance and insights.
+
+**Technologies:** SQL, Power BI, Data Analytics
+
+### 📚 [Goodreads Power BI Dashboard](https://github.com/dilnazpathan/Goodreads-Power-BI-Dashboard-)
+An interactive dashboard exploring book ratings, authors, and reading trends.
+
+**Technologies:** Power BI, Data Visualization, Data Analytics
+
+---
 ---
 
 
