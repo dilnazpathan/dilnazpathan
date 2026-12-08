@@ -89,6 +89,12 @@
 
 ---
 
+### ✨ My Thought
+
+> "Turning curiosity into code, data into insights, and ideas into innovation."
+
+💡 Dream. Learn. Build. Repeat.
+
 
 ## 🤝 Connect With Me
 
