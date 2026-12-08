@@ -106,16 +106,13 @@ An interactive dashboard exploring book ratings, authors, and reading trends.
 
 ---
 
----
 <div align="center">
-
-<br>
-
-<i>"Great ideas begin with curiosity, grow with data, and become reality through AI."</i>
-
-
-<br>
-
+  <br>
+  <i>"Great ideas begin with curiosity, grow with data, and become reality through AI."</i>
+  <br><br>
+  <b>— Dilnaz Pathan</b>
+  <br><br>
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:78C6C3,100:71D0B9&height=100&section=footer" width="100%"/>
 </div>
 
 ---
