@@ -74,13 +74,7 @@
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dilnazpathan&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dilnazpathan&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=dilnazpathan&theme=tokyonight" alt="GitHub Streak" />
@@ -134,6 +128,28 @@ An interactive dashboard exploring book ratings, authors, and reading trends.
 </div>
 
 ---
+
+
+<hr>
+
+<h2 align="center">🎯 Currently Looking For</h2>
+
+<p align="center">
+  <b>Open to Full-Time Opportunities</b>
+</p>
+
+<p align="center">
+  📊 Data Analyst &nbsp; | &nbsp;
+  🤖 Junior Data Scientist &nbsp; | &nbsp;
+  🧠 AI / ML Associate &nbsp; | &nbsp;
+</p>
+
+
+<p align="center">
+  🤝 Open to connecting with recruiters and professionals in Data Science, AI & Analytics.
+</p>
+
+<hr>
 
 
 
